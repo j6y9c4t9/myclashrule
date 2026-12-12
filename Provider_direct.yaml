@@ -5,6 +5,8 @@ payload:
   - DOMAIN-SUFFIX,imtintl.com
   - DOMAIN-SUFFIX,alvindad.us.ci
   - DOMAIN-SUFFIX,dl.openwrt.ai
+  - DOMAIN-SUFFIX,liquipedia.net
+  
 
   #一些需要直连的订阅转换地址
   - DOMAIN-SUFFIX,dnshe.com
