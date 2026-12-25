@@ -1,12 +1,12 @@
 payload:
-  #突然能直连的emby
   - DOMAIN-SUFFIX,pages.dev
+  - DOMAIN-SUFFIX,us.ci
+  - DOMAIN-SUFFIX,304999.xyz
+
   - DOMAIN-SUFFIX,aefd.nelreports.net
   - DOMAIN-SUFFIX,imtintl.com
-  - DOMAIN-SUFFIX,alvindad.us.ci
   - DOMAIN-SUFFIX,dl.openwrt.ai
   - DOMAIN-SUFFIX,liquipedia.net
   - DOMAIN-SUFFIX,liminalnet.org
   - DOMAIN-SUFFIX,552554.xyz
-  #一些需要直连的订阅转换地址
   - DOMAIN-SUFFIX,dnshe.com
