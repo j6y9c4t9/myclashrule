@@ -5,7 +5,7 @@ payload:
 
   - DOMAIN-SUFFIX,aefd.nelreports.net
   - DOMAIN-SUFFIX,imtintl.com
-  - DOMAIN-SUFFIX,dl.openwrt.ai
+ # - DOMAIN-SUFFIX,dl.openwrt.ai
   - DOMAIN-SUFFIX,liquipedia.net
   - DOMAIN-SUFFIX,liminalnet.org
   - DOMAIN-SUFFIX,552554.xyz
