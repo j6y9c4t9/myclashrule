@@ -10,5 +10,8 @@ payload:
   - DOMAIN-SUFFIX,liminalnet.org
   - DOMAIN-SUFFIX,552554.xyz
   - DOMAIN-SUFFIX,dnshe.com
+  #叶子emby
   - DOMAIN-SUFFIX,lyezi.cc
   - DOMAIN-SUFFIX,cs.lyezi.xyz
+  #予初emby
+  - DOMAIN-SUFFIX,yuchu.tv
